@@ -8,7 +8,7 @@ Source lives in the main repositories (`guestbook-app`, `guestbook-frontend`, `g
 
 | Version | Platform | Asset |
 |---|---|---|
-| 1.0.0 (build 4) | Android | `vidbook-1.0.0.apk` |
+| 1.0.0 (build 5) | Android | `vidbook-1.0.0.apk` |
 
 Grab them from the [Releases](../../releases) page.
 
@@ -17,13 +17,13 @@ Grab them from the [Releases](../../releases) page.
 | Field | Value |
 |---|---|
 | `versionName` | 1.0.0 |
-| `versionCode` | 4 |
+| `versionCode` | 5 |
 | `applicationId` | `id.co.sejutakarya.guestbook` |
 | Application label | VidBook |
 | minSdk / targetSdk | 26 / 36 |
 | ABIs | arm64-v8a, armeabi-v7a, x86_64 |
 | Signing | release keystore (PT Karya Inti Global) |
-| SHA-256 | `51F0F73A703091817436881A066067765244A851CB0D385981037D353A510FBF` |
+| SHA-256 | `E51D63A2DB4B700EB5BF4A0070E896637B9CE4B31C9D19ABBA735461E8332901` |
 
 The `applicationId` is intentionally unchanged, so this build installs over an existing Guestbook install and keeps its data. Operators should still export their recordings before switching, because uninstalling the app clears its private storage.
 
