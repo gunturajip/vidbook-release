@@ -1,0 +1,6 @@
+# Build artifacts are attached to GitHub Releases, not committed.
+# GitHub rejects any single file above 100 MB, and the fat APK is ~150 MB.
+*.apk
+*.aab
+*.ipa
+dist/
