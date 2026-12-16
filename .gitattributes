@@ -1,0 +1,4 @@
+# GitHub attaches an auto-generated "Source code" zip/tar.gz to every release.
+# This repository only carries a README, but exclude everything so those
+# archives are empty and cannot be mistaken for app source.
+* export-ignore

@@ -51,6 +51,10 @@ The `applicationId` is intentionally unchanged, so these builds install over an 
 
 GitHub rejects any single file above 100 MB, and the fat APK is roughly 150 MB. Binaries are attached to each release instead; `.gitignore` keeps them out of git.
 
+## Why the generated source archives are empty
+
+GitHub attaches an auto-generated "Source code (zip)" and "Source code (tar.gz)" to every release. `.gitattributes` marks everything `export-ignore`, so releases cut from this commit onward ship empty archives. The application source lives in the private repositories listed above and is never published here.
+
 ## License
 
 Proprietary — © Sejuta Karya.
