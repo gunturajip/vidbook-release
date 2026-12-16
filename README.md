@@ -1,8 +1,6 @@
 # VidBook — Release
 
-Release artifacts for the **VidBook** project by Sejuta Karya.
-
-Source lives in the main repositories (`guestbook-app`, `guestbook-frontend`, `guestbook-backend`). This repository only hosts packaged builds.
+Release artifacts for the **VidBook** product by Sejuta Karya.
 
 ## Downloads
 
@@ -53,7 +51,7 @@ GitHub rejects any single file above 100 MB, and the fat APK is roughly 150 MB. 
 
 ## Why the generated source archives are empty
 
-GitHub attaches an auto-generated "Source code (zip)" and "Source code (tar.gz)" to every release. `.gitattributes` marks everything `export-ignore`, so releases cut from this commit onward ship empty archives. The application source lives in the private repositories listed above and is never published here.
+GitHub attaches an auto-generated "Source code (zip)" and "Source code (tar.gz)" to every release. `.gitattributes` marks everything `export-ignore`, so releases cut from this commit onward ship empty archives. The application source is not published here.
 
 ## License
 
