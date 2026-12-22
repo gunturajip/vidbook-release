@@ -6,6 +6,7 @@ Release artifacts for the **VidBook** product by Sejuta Karya.
 
 | Version | Platform | Asset |
 |---|---|---|
+| 1.1.1 (build 8) | Android | `vidbook-1.1.1.apk` |
 | 1.1.0 (build 7) | Android | `vidbook-1.1.0.apk` |
 | 1.0.1 (build 6) | Android | `vidbook-1.0.1.apk` |
 | 1.0.0 (build 5) | Android | `vidbook-1.0.0.apk` |
@@ -13,6 +14,23 @@ Release artifacts for the **VidBook** product by Sejuta Karya.
 Grab them from the [Releases](../../releases) page.
 
 ## Build details
+
+### 1.1.1 (build 8)
+
+| Field | Value |
+|---|---|
+| `versionName` | 1.1.1 |
+| `versionCode` | 8 |
+| `applicationId` | `id.co.sejutakarya.guestbook` |
+| Application label | VidBook |
+| minSdk / targetSdk | 26 / 36 |
+| ABIs | arm64-v8a, armeabi-v7a, x86_64 |
+| Signing | release keystore (PT Karya Inti Global) |
+| SHA-256 | `8EAB5A134F13216CA69F29B9962782F92D13541E38BD5D1C0DC697FC97D7D82F` |
+
+Adds an in-app update check on Android: **Settings → About → Check for updates**
+downloads the next APK, verifies its SHA-256 and opens Android's installer.
+The About screen now shows the real app version and build number.
 
 ### 1.1.0 (build 7)
 
