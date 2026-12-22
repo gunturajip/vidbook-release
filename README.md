@@ -6,12 +6,30 @@ Release artifacts for the **VidBook** product by Sejuta Karya.
 
 | Version | Platform | Asset |
 |---|---|---|
+| 1.1.0 (build 7) | Android | `vidbook-1.1.0.apk` |
 | 1.0.1 (build 6) | Android | `vidbook-1.0.1.apk` |
 | 1.0.0 (build 5) | Android | `vidbook-1.0.0.apk` |
 
 Grab them from the [Releases](../../releases) page.
 
 ## Build details
+
+### 1.1.0 (build 7)
+
+| Field | Value |
+|---|---|
+| `versionName` | 1.1.0 |
+| `versionCode` | 7 |
+| `applicationId` | `id.co.sejutakarya.guestbook` |
+| Application label | VidBook |
+| minSdk / targetSdk | 26 / 36 |
+| ABIs | arm64-v8a, armeabi-v7a, x86_64 |
+| Signing | release keystore (PT Karya Inti Global) |
+| SHA-256 | `4001A53D72FBA45106A76E450C5463B082749B9F2A230426EDA218C8CADFDF4F` |
+
+Adds an audio-only export option: pick Audio or Video per recording when
+exporting, with `All audio` / `All video` shortcuts and separate
+`Open Video Folder` / `Open Audio Folder` buttons.
 
 ### 1.0.1 (build 6)
 
